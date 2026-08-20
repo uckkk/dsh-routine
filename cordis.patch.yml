@@ -1,0 +1,3 @@
+- insert:
+    - id: routine
+      name: 'dsh-routine'
