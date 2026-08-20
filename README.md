@@ -15,3 +15,7 @@ dsh plugin add github:uckkk/dsh-routine
 ```bash
 dsh plugin add github:uckkk/dsh-routine
 ```
+
+## 使用
+
+安装后在会话中调用该插件注册的工具即可。
